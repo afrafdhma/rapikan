@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.rapikan_log.json
+.pytest_cache/
+.venv/
+.DS_Store
+.done
+.published
+.env
+target/
